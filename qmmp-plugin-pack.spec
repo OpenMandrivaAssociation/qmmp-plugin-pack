@@ -3,8 +3,8 @@
 
 Summary:	A set of extra plug-ins for Qmmp
 Name:		qmmp-plugin-pack
-Version:	2.3.1
-Release:	2
+Version:	2.4.0
+Release:	1
 Group:		Sound
 License:	GPLv2+
 Url:		https://qmmp.ylsoftware.com/plugins.php
@@ -24,7 +24,7 @@ BuildRequires:	cmake(Qt6Sql)
 BuildRequires:	cmake(Qt6OpenGL)
 BuildRequires:	cmake(Qt6OpenGLWidgets)
 BuildRequires:	qt6-qttools
-BuildRequires: cmake(Qt6LinguistTools)
+BuildRequires:	cmake(Qt6LinguistTools)
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(opengl)
 BuildRequires:	pkgconfig(vulkan)
